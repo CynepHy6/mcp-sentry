@@ -1,6 +1,6 @@
 {
     "name": "@cynephy6/mcp-sentry",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": "MCP server for Sentry API",
     "repository": {
         "type": "git",

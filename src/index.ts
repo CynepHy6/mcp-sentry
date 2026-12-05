@@ -49,7 +49,7 @@ const sentryClient = new SentrySdkClient(sentryHost, SENTRY_AUTH);
 // Initialize server
 const server = new McpServer({
     name: "Sentry",
-    version: "1.6.0",
+    version: "1.6.1",
 });
 
 // List projects tool
