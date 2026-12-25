@@ -13,7 +13,7 @@ MCP-сервер для **Sentry API** в Cursor.
   "mcpServers": {
     "sentry": {
       "command": "npx",
-      "args": ["-y", "github:CynepHy6/mcp-sentry#semver:^1"],
+      "args": ["-y", "@cynephy6/mcp-sentry@^1"],
       "env": {
         "SENTRY_AUTH": "your_sentry_auth_token",
         "SENTRY_HOST": "https://sentry.example.com"
@@ -35,6 +35,10 @@ MCP-сервер для **Sentry API** в Cursor.
 
 ### Версия в `args`
 
+`@cynephy6/mcp-sentry@^1` выбирает версию из npm в пределах v1. Для фиксации используйте `@cynephy6/mcp-sentry@1.6.0`.
+
+#### Установка из GitHub
+
 `npx` скачивает пакет из GitHub по адресу `github:CynepHy6/mcp-sentry`. Суффикс после `#` выбирает, **какую версию** установить:
 
 - каждый релиз помечен git-тегом вида `v1.2.0` (история — в [CHANGELOG.md](CHANGELOG.md));
@@ -42,7 +46,7 @@ MCP-сервер для **Sentry API** в Cursor.
 
 | Ref | Пример `args` | Когда использовать |
 |-----|---------------|-------------------|
-| диапазон `v1.x` | `["-y", "github:CynepHy6/mcp-sentry#semver:^1"]` | по умолчанию; при старте MCP подтягивает максимальный git-тег `v1.x` |
+| диапазон `v1.x` | `["-y", "github:CynepHy6/mcp-sentry#semver:^1"]` | при старте MCP подтягивает максимальный git-тег `v1.x` |
 | конкретный тег | `["-y", "github:CynepHy6/mcp-sentry#v1.2.0"]` | зафиксировать версию |
 | exact semver | `["-y", "github:CynepHy6/mcp-sentry#semver:1.2.0"]` | то же, через semver (ищет тег `v1.2.0`) |
 
